@@ -1,0 +1,9 @@
+[project]
+name = "python-retry-storm-lab"
+version = "1.0.0"
+description = "Reproducible benchmark and reference implementation for preventing retry storms in Python asyncio clients using full jitter, retry budgets, and circuit breakers."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start_dir = "tests"

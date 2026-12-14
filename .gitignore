@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+*.tmp
+*.bak
+*.log
+
+# Local Vietnamese workflow notes (keep out of public GitHub repo)
+01-yeu-cau.md
+submission.md
+review-checklist.md
